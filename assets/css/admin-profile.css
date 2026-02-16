@@ -1,0 +1,13 @@
+/* Admin Profile page styles extracted from admin/profile.php */
+.profile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.card { background: var(--admin-card-bg); border: 1px solid var(--admin-border); border-radius: 12px; padding: 24px; }
+.card h2 { color: var(--admin-primary); margin-bottom: 16px; font-size: 20px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { display: flex; flex-direction: column; margin-bottom: 12px; }
+.form-group label { color: var(--admin-text-muted); margin-bottom: 6px; }
+.form-group input { padding: 10px 12px; border-radius: 8px; border: 1px solid var(--admin-border); background: #1f1f1f; color: #fff; }
+.btn-row { display: flex; gap: 12px; margin-top: 12px; }
+.alert { padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; }
+.alert-success { background: rgba(39, 174, 96, 0.1); color: #2ecc71; border: 1px solid rgba(39, 174, 96, 0.3); }
+.alert-error { background: rgba(231, 76, 60, 0.1); color: #e74c3c; border: 1px solid rgba(231, 76, 60, 0.3); }
+@media (max-width: 900px) { .profile-grid { grid-template-columns: 1fr; } .form-row { grid-template-columns: 1fr; } }

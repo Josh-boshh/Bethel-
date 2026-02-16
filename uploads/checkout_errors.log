@@ -1,0 +1,19 @@
+[2025-10-21 10:37:43] DEBUG_VIEW: checkout debug panel opened by customer_id=7
+[2025-10-21 10:38:10] DEBUG_VIEW: checkout debug panel opened by customer_id=7
+[2025-10-21 10:38:53] DEBUG_VIEW: checkout debug panel opened by customer_id=7
+[2025-10-21 10:40:55] POST received. keys=[full_name,phone_number,address,city,state,payment_method,MAX_FILE_SIZE] files_present=yes
+[2025-10-21 10:40:55] POST /checkout: attempt by customer_id=7
+[2025-10-21 10:40:55] SUCCESS: order_id=45 customer_id=7 total=21,000.00
+[2025-10-21 10:41:27] POST received. keys=[full_name,phone_number,address,city,state,payment_method,MAX_FILE_SIZE] files_present=yes
+[2025-10-21 10:41:42] POST received. keys=[place_order,full_name,phone_number,address,city,state,payment_method,MAX_FILE_SIZE] files_present=yes
+[2025-10-21 10:41:42] POST /checkout: attempt by customer_id=7
+[2025-10-21 10:41:42] SUCCESS: order_id=46 customer_id=7 total=40,000.00
+[2025-10-23 14:12:09] POST received. keys=[place_order,full_name,phone_number,address,city,state,payment_method,MAX_FILE_SIZE] files_present=yes
+[2025-10-23 14:12:09] POST /checkout: attempt by customer_id=8
+[2025-10-23 14:12:09] SUCCESS: order_id=47 customer_id=8 total=27,000.00
+[2025-10-27 14:20:22] POST received. keys=[place_order,full_name,phone_number,address,city,state,payment_method,MAX_FILE_SIZE] files_present=yes
+[2025-10-27 14:20:22] POST /checkout: attempt by customer_id=2
+[2025-10-27 14:20:22] SUCCESS: order_id=48 customer_id=2 total=7,000.00
+[2025-10-28 10:42:21] POST received. keys=[place_order,full_name,phone_number,address,city,state,payment_method,MAX_FILE_SIZE] files_present=yes
+[2025-10-28 10:42:21] POST /checkout: attempt by customer_id=2
+[2025-10-28 10:42:21] SUCCESS: order_id=49 customer_id=2 total=7,000.00
